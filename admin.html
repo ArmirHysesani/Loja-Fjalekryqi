@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="sq"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Editori i sfidave · Fjalëkryq</title><link rel="stylesheet" href="css/style.css"></head>
+<body><main class="app"><a href="index.html">← Loja</a><h1 class="heading">Shto një sfidë</h1>
+<label class="label" for="level">Niveli</label><select id="level" class="field"><option value="1">E lehtë</option><option value="2">Mesatare</option><option value="3">E vështirë</option></select>
+<label class="label" for="grid">Zgjidhja 7×7</label><p class="subtle">Shkruaj shtatë rreshta me nga shtatë katrorë. Vendos # për çdo katror të zi. Çdo fjalë duhet të ketë të paktën tri shkronja dhe të kryqëzohet me një tjetër.</p>
+<textarea rows="7" id="grid" class="field" spellcheck="false" style="font-family:monospace;text-transform:uppercase"></textarea>
+<button id="check" class="btn primary">Kontrollo rrjetën</button><p id="status" role="status"></p>
+<form id="questions" class="stack"></form>
+<p class="subtle">Pas shkarkimit, zëvendëso skedarin me të njëjtin emër te js/sfidat dhe përditëso versionin e cache-it te service-worker.js.</p></main>
+<script src="js/sfidat/lehte.js"></script><script src="js/sfidat/mesatare.js"></script><script src="js/sfidat/veshtire.js"></script><script src="js/editor.js"></script></body></html>
